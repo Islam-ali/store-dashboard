@@ -44,7 +44,7 @@ export class AppMenu implements OnInit {
                     { label: this.translate.instant('navigation.businessProfile'), icon: 'pi pi-fw pi-briefcase', routerLink: ['/business-profile'] },
                     { label: this.translate.instant('navigation.menuLinks'), icon: 'pi pi-fw pi-link', routerLink: ['/menu-links'] },
                     { label: this.translate.instant('navigation.heroSections'), icon: 'pi pi-fw pi-image', routerLink: ['/hero'] },
-                    { label: this.translate.instant('navigation.featuredCollections'), icon: 'pi pi-fw pi-star', routerLink: ['/featured-collections'] },
+                    // { label: this.translate.instant('navigation.featuredCollections'), icon: 'pi pi-fw pi-star', routerLink: ['/featured-collections'] },
                     {
                         label: this.translate.instant('navigation.heroLayouts'),
                         icon: 'pi pi-fw pi-th-large',
@@ -61,7 +61,10 @@ export class AppMenu implements OnInit {
                     },
                     { label: this.translate.instant('navigation.banners'), icon: 'pi pi-fw pi-megaphone', routerLink: ['/banners'] },
                     { label: this.translate.instant('navigation.features'), icon: 'pi pi-fw pi-sliders-h', routerLink: ['/features'] },
-                    { label: this.translate.instant('navigation.reviews'), icon: 'pi pi-fw pi-star', routerLink: ['/reviews'] }
+                    { label: this.translate.instant('navigation.reviews'), icon: 'pi pi-fw pi-star', routerLink: ['/reviews'] ,
+                        badge: this.translate.instant('common.new'),
+                        badgeClass: 'bg-blue-500 text-white'
+                     }
                 ]
             },
             {
